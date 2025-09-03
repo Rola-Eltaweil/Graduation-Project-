@@ -1,0 +1,170 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities; /* لإزالة الشكل الافتراضي */
+
+
+
+body {
+  font-family: "Alexandria", sans-serif;
+  direction: rtl;
+}
+.container {
+  width: 95%;
+  margin: auto;
+}
+
+input::placeholder {
+  color: #000000A3;
+}
+
+.placeholderDoctor input::placeholder {
+  color: #BBBBBB;
+}
+
+
+input {
+  border: 1px solid #053E5B3D;
+  border-radius: 8px;
+  color: #000000A3;
+  font-size: 24px;
+  outline: none;
+  background-color: white;
+  font-size: 18px;
+}
+
+.square-radio {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #053E5B3D;
+  border-radius: 2px; /* 0 لو بدك مربع بزوايا حادة */
+  cursor: pointer;
+  position: relative;
+}
+
+.square-radio:checked {
+  background-color: #0A385A;
+}
+
+.swipper .swiper-button-prev,.swipper .swiper-button-next{
+  background-color: #fff;
+  height: 35px;
+  width: 35px;
+  min-width: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all ease 0.3s;
+}
+
+
+.swipper .swiper-button-prev::after,.swipper .swiper-button-next::after {
+  font-size: 14px !important; /* تصغير الأيقونة نفسها */
+  color: #000;
+  font-weight: 600;
+  
+}
+
+.swipper .swiper-button-prev:hover::after,.swipper .swiper-button-next:hover::after {
+  color: #fff;
+
+  
+}
+
+.swipper .swiper-button-prev:hover,.swipper .swiper-button-next:hover {
+  color: #fff;
+  background-color:#053E5B ;
+
+}
+
+.swiper-slide .swiper-slide-active {
+  margin-bottom: 0 !important;
+
+}
+
+.swiper-wrapper {
+    margin-bottom: 0 !important;
+    height: 580px !important;
+
+}
+
+.newswiper .swiper-wrapper{
+  height: 280px !important;
+}
+
+.dialog {
+  padding: 50px 20px !important;
+
+
+}
+
+.MuiStepIcon-root {
+  color: #d0d0d0 !important; /* اللون الافتراضي للدوائر */
+}
+
+.MuiStepIcon-root.Mui-active {
+  color: #053E5B !important; /* لون الدائرة المفعلة */
+}
+
+.MuiStepIcon-root.Mui-completed {
+  color: #053E5B !important; /* لون الدائرة المكتملة */
+}
+
+
+
+
+.my-confirm-button {
+  background-color: #d90429 !important; /* أحمر */
+  color: white !important;
+  font-size: 16px !important;
+}
+
+.my-cancel-button {
+  background-color: #cccccc !important; /* رمادي */
+  color: black !important;
+  font-size: 16px !important;
+}
+
+.swal2-title {
+  font-size: 20px !important;
+
+}
+
+.swal2-html-container {
+  font-size: 14px !important;
+
+}
+
+.my-icon-size {
+  width: 60px !important;
+  height: 60px !important;
+  font-size: 17px !important;
+}
+
+.swal2-icon-content{
+  width: 30px !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swal2-confirm .swal2-styled{
+  background-color: green;
+}
+
+.swal2-confirm {
+  background-color: #28a745 !important; /* أخضر */
+  color: white !important; /* لون النص */
+  border: none !important;
+  border-radius: 5px !important;
+  font-weight: 500;
+  padding: 8px 20px;
+}
+
+/* في حالة تمرير الماوس */
+.swal2-confirm:hover {
+  background-color: #218838 !important; /* أخضر أغمق */
+}

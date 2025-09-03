@@ -1,0 +1,9 @@
+.layout {
+    background-image: url('./assets/UP CLINIC 1.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 50%;
+    height: 300px;
+    margin: 0 auto;
+    margin-top:40px;
+}
